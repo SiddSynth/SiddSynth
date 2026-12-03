@@ -1,90 +1,129 @@
-# 💫 About Me
+<div align="center">
 
-Hi, I'm Siddharth 👋
+<!-- 🎬 SECTION 1: CINEMATIC HERO -->
+<img src="./hero.svg?v=1" alt="Siddharth Sharma (SiddSynth) — The AI Shinobi: AI Developer, AI Tinkerer, Creative Engineer, Data Science Enthusiast" width="100%"/>
 
-🎓 B.Tech in Computer Science (Artificial Intelligence)
+<br/>
 
-I build and deploy **full-stack web applications, backend APIs, and AI-powered systems**. I enjoy turning ideas into practical software and working across the stack — from frontend interfaces and REST APIs to databases, retrieval systems, and AI integrations.
+<img src="./assets/dividers/shinobi-divider.svg?v=1" alt="Animated Hidden Leaf shinobi divider" width="520"/>
 
-## 🛠️ What I Build
+<br/>
 
-- 🌐 Full-stack applications with **Next.js, React, TypeScript, and Tailwind CSS**
-- ⚙️ Backend services and **REST APIs** with **NestJS and Node.js**
-- 🗄️ Database-driven applications using **PostgreSQL, MySQL, SQLite, and TypeORM**
-- 🤖 AI-powered applications using **Python, Gemini, LangChain, RAG, ChromaDB, and Hugging Face**
-- 🔎 Retrieval systems using **hybrid search, BM25, vector search, and RRF**
-- 🧪 Evaluation workflows for testing AI systems for reliability and answer quality
+<!-- 🍥 SECTION 2: MY NINJA WAY -->
+<img src="./ninja-way.svg?v=1" alt="My Ninja Way — Stay curious, keep building, never stop evolving. Capabilities and four personality chakra seals." width="100%"/>
 
-## 🚀 Featured Projects
+<br/><br/>
 
-### ⚡ EV Charger Operations Platform
-Full-stack operations platform for managing EV charging networks.
+<!-- ⚡ SECTION 3: JUTSU ARSENAL -->
+<img src="./jutsu-stack.svg?v=1" alt="Jutsu Arsenal — Tools I work with across AI & Generative AI, Data & ML, Full-Stack Engineering, and Databases & Infrastructure" width="100%"/>
 
-**Next.js · React · TypeScript · NestJS · REST APIs · PostgreSQL · TypeORM**
+<br/><br/>
 
-🔗 [Live Demo](https://ev-charger-operations-platform-gijy.vercel.app) · [GitHub](https://github.com/SiddSynth/EV-Charger-Operations-Platform)
+<!-- 🪪 SECTION 4: SHINOBI REGISTRATION & MISSION DASHBOARD -->
+<img src="./ninja-id.svg?v=1" alt="Shinobi Registration ID Card for Siddharth Sharma (SiddSynth) and verified GitHub Mission Dashboard" width="100%"/>
 
-### 🧠 QueryMate — Natural Language SQL & Analytics
-Business intelligence system that converts natural-language questions into SQL queries and returns AI-generated insights from structured data.
+<br/><br/>
 
-**Python · SQL · SQLite · Google Gemini · LangChain · Pandas · Scikit-learn**
+</div>
 
-🔗 [GitHub](https://github.com/SiddSynth/querymate-ai-business-intelligence)
+## 🍥 S-Rank Missions
 
-### 📊 Financial Research Assistant — Agentic RAG
-Agentic RAG system for analyzing SEC 10-K filings using query routing, structured financial execution, hybrid retrieval, and metadata filtering.
+<table>
+  <thead>
+    <tr>
+      <th>MISSION</th>
+      <th>OBJECTIVE</th>
+      <th>JUTSU USED</th>
+      <th align="center">STARS</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/SiddSynth/AI-Sentinal"><b>AI Sentinel</b></a></td>
+      <td>Enterprise-inspired AI agent validation suite for adversarial persona simulation, guardrail stress-testing, hallucination detection, and automated prompt repair.</td>
+      <td><code>Python</code> <code>FastAPI</code> <code>Gemini</code></td>
+      <td align="center"><b>0</b></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/SiddSynth/Podcast-OS"><b>Podcast OS</b></a></td>
+      <td>AI-powered operating system for podcast teams — automating guest research, semantic transcript search, and viral clip discovery.</td>
+      <td><code>Next.js</code> <code>FastAPI</code> <code>Gemini</code> <code>LangChain</code> <code>ChromaDB</code></td>
+      <td align="center"><b>0</b></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/SiddSynth/querymate-ai-business-intelligence"><b>QueryMate</b></a></td>
+      <td>AI business intelligence assistant translating natural-language questions into safe read-only SQLite queries, interactive charts, and executive insights.</td>
+      <td><code>Next.js</code> <code>TypeScript</code> <code>Python</code> <code>SQLite</code> <code>Gemini</code></td>
+      <td align="center"><b>0</b></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/SiddSynth/agentic-rag-financial-analyst"><b>Agentic RAG Financial Analyst</b></a></td>
+      <td>SEC 10-K financial document research system pairing an LLM query router with Pandas computation and metadata-filtered hybrid retrieval (BM25 + Vector + RRF).</td>
+      <td><code>Python</code> <code>LangChain</code> <code>Gemini</code> <code>ChromaDB</code> <code>Pandas</code></td>
+      <td align="center"><b>0</b></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/SiddSynth/EV-Charger-Operations-Platform"><b>EV Charger Operations Platform</b></a></td>
+      <td>Full-stack EV charging network operations platform for station monitoring, session workflows, and management dashboards.</td>
+      <td><code>Next.js</code> <code>TypeScript</code> <code>NestJS</code> <code>PostgreSQL</code> <code>TypeORM</code></td>
+      <td align="center"><b>0</b></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/SiddSynth/SiddSynthh"><b>Portfolio</b></a></td>
+      <td>Cinematic, interactive developer portfolio showcasing work across AI, data, software engineering, and creative experimentation.</td>
+      <td><code>React</code> <code>TypeScript</code> <code>Vite</code></td>
+      <td align="center"><b>0</b></td>
+    </tr>
+  </tbody>
+</table>
 
-**Python · LangChain · Gemini · ChromaDB · BM25 · Pandas**
+<div align="center">
 
-🔗 [GitHub](https://github.com/SiddSynth/agentic-rag-financial-analyst)
+<a href="https://github.com/SiddSynth?tab=repositories"><b>→ Explore all 13 public repositories</b></a>
 
-## 💼 Experience
+<br/><br/>
 
-- **Data Analyst Intern @ Excelerate**
-- **Data Science Intern @ EcoTech Services**
+<!-- 🎭 SECTION 6: BEYOND THE CODE -->
+<img src="./about-life.svg?v=1" alt="Beyond the Code — Anime & Cinema, Gaming, Theatre & Udaan Dramatics, and AI Storytelling" width="100%"/>
 
-## 🌱 Currently
+<br/>
 
-Building stronger software engineering fundamentals, developing full-stack projects, and looking for opportunities to work on **software development and AI-enabled applications**.
+<img src="./assets/dividers/chakra-divider.svg?v=1" alt="Animated chakra scroll divider" width="520"/>
 
-## 🎭 Beyond Tech
+<br/>
 
-Head of **Udaan Dramatics Society** 🎭
+### 🌃 My Hidden Leaf Contribution Village
 
-I enjoy storytelling, stage performances, and creative expression.
+*Every commit builds another part of the village.*
 
-## 📫 Let's Connect
+<!-- Uncomment after merging to main and running `.github/workflows/profile-3d.yml` to generate `profile-3d-contrib/profile-night-view.svg`:
+<img src="./profile-3d-contrib/profile-night-view.svg?v=1" alt="3D Hidden Leaf Contribution Village generated by github-profile-3d-contrib" width="100%"/>
+-->
 
-- LinkedIn: [linkedin.com/in/siddharth633](https://linkedin.com/in/siddharth633)
-- Email: [siddharthsharma0633@gmail.com](mailto:siddharthsharma0633@gmail.com)
-- Portfolio: [siddynth.github.io](https://siddynth.github.io)
+> **Contribution Village Initializing:** Run the **3D Contribution Village** workflow (`.github/workflows/profile-3d.yml`) from the Actions tab after merging to `main` to generate `profile-3d-contrib/profile-night-view.svg`, then uncomment the image tag above.
 
----
+<br/>
 
-# 💻 Tech Stack
+<!-- 🤝 SECTION 8: JOIN THE SQUAD -->
+<img src="./connect.svg?v=1" alt="Join the Squad — Let's build something legendary. Connect with Siddharth Sharma (SiddSynth)" width="100%"/>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge&logo=typeorm&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+<br/>
 
-### ✍️ Random Dev Quote
+<a href="https://github.com/SiddSynth"><img src="https://img.shields.io/badge/GitHub-SiddSynth-ff7a1a?style=for-the-badge&logo=github&logoColor=0b0d13" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/siddharth633"><img src="https://img.shields.io/badge/LinkedIn-siddharth633-4aa8ff?style=for-the-badge&logo=linkedin&logoColor=0b0d13" alt="LinkedIn"/></a>
+<a href="mailto:siddharthsharma0633@gmail.com"><img src="https://img.shields.io/badge/Email-siddharthsharma0633@gmail.com-e2383f?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email"/></a>
+<a href="https://siddsynth.github.io"><img src="https://img.shields.io/badge/Portfolio-siddsynth.github.io-2fd48a?style=for-the-badge&logo=vercel&logoColor=0b0d13" alt="Portfolio"/></a>
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<br/><br/>
 
----
+<sub><b>Siddharth Sharma (SiddSynth)</b> · B.Tech CSE (AI), June 2026 · Lucknow, India · Internships: Excelerate &amp; EcoTech Services · Udaan Dramatics Society</sub>
 
-![Profile Views](https://visitcount.itsvg.in/api?id=SiddSynth&icon=0&color=0)
+<br/><br/>
+
+<img src="./assets/dividers/shinobi-divider.svg?v=1" alt="Closing shinobi chakra seal" width="380"/>
+
+<br/>
+
+**Stay curious. Keep building. Believe it.** 🍥
+
+</div>
