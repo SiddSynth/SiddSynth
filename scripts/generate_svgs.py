@@ -1214,7 +1214,7 @@ def build_connect(fonts_css: str) -> str:
         ),
         (
             "Portfolio",
-            "siddsynth.github.io",
+            "portfolio-app-normie1.vercel.app",
             "#2fd48a",
             '<g fill="none" stroke="#2fd48a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a14 14 0 0 1 0 19M12 2.5a14 14 0 0 0 0 19"/></g>',
         ),

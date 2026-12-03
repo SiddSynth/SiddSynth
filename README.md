@@ -105,14 +105,14 @@
 <br/>
 
 <!-- 🤝 SECTION 8: JOIN THE SQUAD -->
-<img src="./connect.svg?v=1" alt="Join the Squad — Let's build something legendary. Connect with Siddharth Sharma (SiddSynth)" width="100%"/>
+<img src="./connect.svg?v=2" alt="Join the Squad — Let's build something legendary. Connect with Siddharth Sharma (SiddSynth)" width="100%"/>
 
 <br/>
 
 <a href="https://github.com/SiddSynth"><img src="https://img.shields.io/badge/GitHub-SiddSynth-ff7a1a?style=for-the-badge&logo=github&logoColor=0b0d13" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/siddharth633"><img src="https://img.shields.io/badge/LinkedIn-siddharth633-4aa8ff?style=for-the-badge&logo=linkedin&logoColor=0b0d13" alt="LinkedIn"/></a>
 <a href="mailto:siddharthsharma0633@gmail.com"><img src="https://img.shields.io/badge/Email-siddharthsharma0633@gmail.com-e2383f?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email"/></a>
-<a href="https://siddsynth.github.io"><img src="https://img.shields.io/badge/Portfolio-siddsynth.github.io-2fd48a?style=for-the-badge&logo=vercel&logoColor=0b0d13" alt="Portfolio"/></a>
+<a href="https://portfolio-app-normie1.vercel.app"><img src="https://img.shields.io/badge/Portfolio-portfolio--app--normie1.vercel.app-2fd48a?style=for-the-badge&logo=vercel&logoColor=0b0d13" alt="Portfolio"/></a>
 
 <br/><br/>
 
