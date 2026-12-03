@@ -1,0 +1,158 @@
+{
+  "username": "SiddSynth",
+  "name": "Siddharth Sharma",
+  "public_repos": 13,
+  "api_public_repos": 13,
+  "total_stars": 0,
+  "total_forks": 0,
+  "followers": 0,
+  "following": 0,
+  "snapshot_iso": "2026-12-03T07:56:05Z",
+  "snapshot_label": "DEC 03, 2026",
+  "inclusion_rules": "All owned public repositories returned by /users/SiddSynth/repos?type=owner (paginated, 100/page).",
+  "repos": [
+    {
+      "name": "AI-Sentinal",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "fork": false,
+      "homepage": "https://ai-sentinal-delta.vercel.app",
+      "description": "AI Sentinel is an independent, enterprise-inspired validation suite designed to stress-test AI customer agents before deployment. It is not intended to replicate Rezo.ai's platform, but rather to demonstrate how an additional validation layer could fit into enterprise conversational AI workflows.",
+      "html_url": "https://github.com/SiddSynth/AI-Sentinal",
+      "updated_at": "2026-11-25T17:26:04Z"
+    },
+    {
+      "name": "querymate-ai-business-intelligence",
+      "stars": 0,
+      "forks": 0,
+      "language": "Jupyter Notebook",
+      "fork": false,
+      "homepage": "https://querymate-ai-business-intelligence.vercel.app",
+      "description": "AI-powered Business Intelligence platform using Python, SQLite, LangChain, and Gemini for natural language analytics.",
+      "html_url": "https://github.com/SiddSynth/querymate-ai-business-intelligence",
+      "updated_at": "2026-11-25T07:46:27Z"
+    },
+    {
+      "name": "Podcast-OS",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "fork": false,
+      "homepage": "",
+      "description": "An AI-powered Operating System for modern podcast production teams. Automates guest research, semantic transcript search, viral clip detection, and sponsor outreach.",
+      "html_url": "https://github.com/SiddSynth/Podcast-OS",
+      "updated_at": "2026-11-22T16:19:01Z"
+    },
+    {
+      "name": "SiddSynthh",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "fork": false,
+      "homepage": "https://portfolio-app-normie1.vercel.app",
+      "description": "A cinematic, interactive portfolio built to showcase my work across AI, data, software, and creative experimentation \u2014 blending thoughtful storytelling with modern web experiences.",
+      "html_url": "https://github.com/SiddSynth/SiddSynthh",
+      "updated_at": "2026-11-14T15:18:55Z"
+    },
+    {
+      "name": "GovOne",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "fork": false,
+      "homepage": "https://gov-one-seven.vercel.app",
+      "description": "",
+      "html_url": "https://github.com/SiddSynth/GovOne",
+      "updated_at": "2026-08-29T11:58:31Z"
+    },
+    {
+      "name": "EV-Charger-Operations-Platform",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "fork": false,
+      "homepage": "https://ev-charger-operations-platform.vercel.app",
+      "description": "",
+      "html_url": "https://github.com/SiddSynth/EV-Charger-Operations-Platform",
+      "updated_at": "2026-08-27T19:44:04Z"
+    },
+    {
+      "name": "SiddSynth.github.io",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "fork": false,
+      "homepage": "",
+      "description": "",
+      "html_url": "https://github.com/SiddSynth/SiddSynth.github.io",
+      "updated_at": "2026-08-27T08:08:06Z"
+    },
+    {
+      "name": "SiddSynth",
+      "stars": 0,
+      "forks": 0,
+      "language": "Markdown",
+      "fork": false,
+      "homepage": "",
+      "description": "",
+      "html_url": "https://github.com/SiddSynth/SiddSynth",
+      "updated_at": "2026-08-27T08:03:02Z"
+    },
+    {
+      "name": "agentic-rag-financial-analyst",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "fork": false,
+      "homepage": "",
+      "description": "An Agentic RAG assistant for analyzing SEC 10-K filings. Features an LLM query router directing numeric questions to a Pandas calculation tool and narrative questions to a metadata-filtered Hybrid RAG engine (BM25 + Vector). Achieved 100% Faithfulness and 94% Relevancy on a 25-query evaluation benchmark.",
+      "html_url": "https://github.com/SiddSynth/agentic-rag-financial-analyst",
+      "updated_at": "2026-07-06T16:41:05Z"
+    },
+    {
+      "name": "RAG-Chatbot-Streamlit",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "fork": false,
+      "homepage": "",
+      "description": "A full-stack RAG (Retrieval-Augmented Generation) application built with LangChain and Streamlit that allows users to chat with their custom text data using local vector embeddings and open-source LLMs",
+      "html_url": "https://github.com/SiddSynth/RAG-Chatbot-Streamlit",
+      "updated_at": "2025-12-17T12:43:14Z"
+    },
+    {
+      "name": "Superstore-Analytics-Project",
+      "stars": 0,
+      "forks": 0,
+      "language": "Jupyter Notebook",
+      "fork": false,
+      "homepage": "",
+      "description": "An end-to-end retail analytics solution integrating Python machine learning forecasts and automated GPT insights into an interactive Power BI dashboard",
+      "html_url": "https://github.com/SiddSynth/Superstore-Analytics-Project",
+      "updated_at": "2025-12-07T15:23:52Z"
+    },
+    {
+      "name": "smart-waste-classifier",
+      "stars": 0,
+      "forks": 0,
+      "language": "Jupyter Notebook",
+      "fork": false,
+      "homepage": "",
+      "description": "Waste image classifier using MobileNetV2",
+      "html_url": "https://github.com/SiddSynth/smart-waste-classifier",
+      "updated_at": "2025-11-13T20:06:40Z"
+    },
+    {
+      "name": "movie-recommendation-system",
+      "stars": 0,
+      "forks": 0,
+      "language": "Jupyter Notebook",
+      "fork": false,
+      "homepage": "",
+      "description": "A movie recommendation system using content-based filtering",
+      "html_url": "https://github.com/SiddSynth/movie-recommendation-system",
+      "updated_at": "2025-08-03T16:32:23Z"
+    }
+  ]
+}

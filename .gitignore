@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+assets/processed/fonts/raw/
+assets/processed/check_*.jpg
+.DS_Store
+Thumbs.db
