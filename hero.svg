@@ -142,7 +142,7 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
   <!-- Verified GitHub stats + availability badge -->
   <g class="fu" style="animation-delay:2.85s">
     <rect x="52" y="402" width="96" height="54" rx="12" fill="#fff" fill-opacity=".03" stroke="#272e42"/>
-    <text class="sg" x="66" y="431" font-size="22" fill="#ff7a1a">13</text>
+    <text class="sg" x="66" y="431" font-size="22" fill="#ff7a1a">14</text>
     <text class="jb" x="66" y="447" font-size="9" fill="#8b93a7" letter-spacing="1.4">REPOS</text>
   </g>
   <g class="fu" style="animation-delay:2.97s">
