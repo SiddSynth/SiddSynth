@@ -9,6 +9,23 @@
 
 <br/>
 
+</div>
+
+I build and test AI tools for agent evaluation, business analytics, and creator workflows. [Explore my portfolio](https://portfolio-app-normie1.vercel.app).
+
+## Selected projects
+
+| Project | What I built | Evidence |
+| --- | --- | --- |
+| [AI Sentinel](https://github.com/SiddSynth/AI-Sentinal) | A QA workbench that scores simulated agent conversations and proposes prompt revisions | [Recorded walkthrough](https://github.com/SiddSynth/AI-Sentinal/blob/main/Demo%20for%20AI%20Sentinal.mp4) |
+| [QueryMate AI](https://github.com/SiddSynth/querymate-ai-business-intelligence) | A natural-language BI tool with SQL validation, SQLite execution, and interactive results | [Query pipeline](https://github.com/SiddSynth/querymate-ai-business-intelligence/blob/main/src/app/api/query/route.ts) |
+| [Podcast OS](https://github.com/SiddSynth/Podcast-OS) | A producer toolkit for transcript search, guest research, and clip discovery | [Recorded walkthrough](https://github.com/SiddSynth/Podcast-OS/blob/main/Screen%20Recording%202026-07-20%20175011.mp4) |
+| [Agentic RAG Financial Analyst](https://github.com/SiddSynth/agentic-rag-financial-analyst) | A financial document assistant with separate calculation and retrieval paths | [Evaluation harness](https://github.com/SiddSynth/agentic-rag-financial-analyst/blob/main/scripts/evaluate_system.py) |
+| [EV Charger Operations Platform](https://github.com/SiddSynth/EV-Charger-Operations-Platform) | A Next.js and NestJS operations dashboard with PostgreSQL and maintenance workflows | [Architecture and setup](https://github.com/SiddSynth/EV-Charger-Operations-Platform/blob/main/README.md) |
+| [Interactive Portfolio](https://github.com/SiddSynth/SiddSynthh) | A scroll-driven Next.js showcase with interactive project demos | [Performance report](https://github.com/SiddSynth/SiddSynthh/blob/main/docs/portfolio-performance.md) |
+
+<div align="center">
+
 <!-- 🍥 SECTION 2: MY NINJA WAY -->
 <img src="./ninja-way.svg?v=1" alt="My Ninja Way — Stay curious, keep building, never stop evolving. Capabilities and four personality chakra seals." width="100%"/>
 
@@ -26,60 +43,9 @@
 
 </div>
 
-## 🍥 S-Rank Missions
-
-<table>
-  <thead>
-    <tr>
-      <th>MISSION</th>
-      <th>OBJECTIVE</th>
-      <th>JUTSU USED</th>
-      <th align="center">STARS</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/SiddSynth/AI-Sentinal"><b>AI Sentinel</b></a></td>
-      <td>Enterprise-inspired AI agent validation suite for adversarial persona simulation, guardrail stress-testing, hallucination detection, and automated prompt repair.</td>
-      <td><code>Python</code> <code>FastAPI</code> <code>Gemini</code></td>
-      <td align="center"><b>0</b></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/SiddSynth/Podcast-OS"><b>Podcast OS</b></a></td>
-      <td>AI-powered operating system for podcast teams — automating guest research, semantic transcript search, and viral clip discovery.</td>
-      <td><code>Next.js</code> <code>FastAPI</code> <code>Gemini</code> <code>LangChain</code> <code>ChromaDB</code></td>
-      <td align="center"><b>0</b></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/SiddSynth/querymate-ai-business-intelligence"><b>QueryMate</b></a></td>
-      <td>AI business intelligence assistant translating natural-language questions into safe read-only SQLite queries, interactive charts, and executive insights.</td>
-      <td><code>Next.js</code> <code>TypeScript</code> <code>Python</code> <code>SQLite</code> <code>Gemini</code></td>
-      <td align="center"><b>0</b></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/SiddSynth/agentic-rag-financial-analyst"><b>Agentic RAG Financial Analyst</b></a></td>
-      <td>SEC 10-K financial document research system pairing an LLM query router with Pandas computation and metadata-filtered hybrid retrieval (BM25 + Vector + RRF).</td>
-      <td><code>Python</code> <code>LangChain</code> <code>Gemini</code> <code>ChromaDB</code> <code>Pandas</code></td>
-      <td align="center"><b>0</b></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/SiddSynth/EV-Charger-Operations-Platform"><b>EV Charger Operations Platform</b></a></td>
-      <td>Full-stack EV charging network operations platform for station monitoring, session workflows, and management dashboards.</td>
-      <td><code>Next.js</code> <code>TypeScript</code> <code>NestJS</code> <code>PostgreSQL</code> <code>TypeORM</code></td>
-      <td align="center"><b>0</b></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/SiddSynth/SiddSynthh"><b>Portfolio</b></a></td>
-      <td>Cinematic, interactive developer portfolio showcasing work across AI, data, software engineering, and creative experimentation.</td>
-      <td><code>React</code> <code>TypeScript</code> <code>Vite</code></td>
-      <td align="center"><b>0</b></td>
-    </tr>
-  </tbody>
-</table>
-
 <div align="center">
 
-<a href="https://github.com/SiddSynth?tab=repositories"><b>→ Explore all 13 public repositories</b></a>
+<a href="https://github.com/SiddSynth?tab=repositories"><b>Explore all repositories</b></a>
 
 <br/><br/>
 
@@ -96,11 +62,7 @@
 
 *Every commit builds another part of the village.*
 
-<!-- Uncomment after merging to main and running `.github/workflows/profile-3d.yml` to generate `profile-3d-contrib/profile-night-view.svg`:
-<img src="./profile-3d-contrib/profile-night-view.svg?v=1" alt="3D Hidden Leaf Contribution Village generated by github-profile-3d-contrib" width="100%"/>
--->
-
-> **Contribution Village Initializing:** Run the **3D Contribution Village** workflow (`.github/workflows/profile-3d.yml`) from the Actions tab after merging to `main` to generate `profile-3d-contrib/profile-night-view.svg`, then uncomment the image tag above.
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" width="100%"/>
 
 <br/>
 
