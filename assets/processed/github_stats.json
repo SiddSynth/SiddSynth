@@ -7,10 +7,32 @@
   "total_forks": 0,
   "followers": 0,
   "following": 0,
-  "snapshot_iso": "2026-12-07T00:52:51Z",
-  "snapshot_label": "DEC 07, 2026",
+  "snapshot_iso": "2026-12-08T06:20:11Z",
+  "snapshot_label": "DEC 08, 2026",
   "inclusion_rules": "All owned public repositories returned by /users/SiddSynth/repos?type=owner (paginated, 100/page).",
   "repos": [
+    {
+      "name": "Podcast-OS",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "fork": false,
+      "homepage": "",
+      "description": "An AI-powered Operating System for modern podcast production teams. Automates guest research, semantic transcript search, viral clip detection, and sponsor outreach.",
+      "html_url": "https://github.com/SiddSynth/Podcast-OS",
+      "updated_at": "2026-12-08T05:29:52Z"
+    },
+    {
+      "name": "AI-Sentinal",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "fork": false,
+      "homepage": "https://ai-sentinal-delta.vercel.app",
+      "description": "AI Sentinel is an independent, enterprise-inspired validation suite designed to stress-test AI customer agents before deployment. It is not intended to replicate Rezo.ai's platform, but rather to demonstrate how an additional validation layer could fit into enterprise conversational AI workflows.",
+      "html_url": "https://github.com/SiddSynth/AI-Sentinal",
+      "updated_at": "2026-12-07T12:52:51Z"
+    },
     {
       "name": "SiddSynth.github.io",
       "stars": 0,
@@ -45,17 +67,6 @@
       "updated_at": "2026-12-03T08:35:48Z"
     },
     {
-      "name": "AI-Sentinal",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "fork": false,
-      "homepage": "https://ai-sentinal-delta.vercel.app",
-      "description": "AI Sentinel is an independent, enterprise-inspired validation suite designed to stress-test AI customer agents before deployment. It is not intended to replicate Rezo.ai's platform, but rather to demonstrate how an additional validation layer could fit into enterprise conversational AI workflows.",
-      "html_url": "https://github.com/SiddSynth/AI-Sentinal",
-      "updated_at": "2026-11-25T17:26:04Z"
-    },
-    {
       "name": "querymate-ai-business-intelligence",
       "stars": 0,
       "forks": 0,
@@ -65,17 +76,6 @@
       "description": "AI-powered Business Intelligence platform using Python, SQLite, LangChain, and Gemini for natural language analytics.",
       "html_url": "https://github.com/SiddSynth/querymate-ai-business-intelligence",
       "updated_at": "2026-11-25T07:46:27Z"
-    },
-    {
-      "name": "Podcast-OS",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "fork": false,
-      "homepage": "",
-      "description": "An AI-powered Operating System for modern podcast production teams. Automates guest research, semantic transcript search, viral clip detection, and sponsor outreach.",
-      "html_url": "https://github.com/SiddSynth/Podcast-OS",
-      "updated_at": "2026-11-22T16:19:01Z"
     },
     {
       "name": "SiddSynthh",
