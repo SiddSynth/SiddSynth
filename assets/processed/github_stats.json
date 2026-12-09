@@ -7,10 +7,21 @@
   "total_forks": 0,
   "followers": 0,
   "following": 0,
-  "snapshot_iso": "2026-12-08T06:20:11Z",
-  "snapshot_label": "DEC 08, 2026",
+  "snapshot_iso": "2026-12-09T03:59:22Z",
+  "snapshot_label": "DEC 09, 2026",
   "inclusion_rules": "All owned public repositories returned by /users/SiddSynth/repos?type=owner (paginated, 100/page).",
   "repos": [
+    {
+      "name": "agentic-rag-financial-analyst",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "fork": false,
+      "homepage": "https://agentic-rag-financial-analyst-pxwu.vercel.app",
+      "description": "An Agentic RAG assistant for analyzing SEC 10-K filings. Features an LLM query router directing numeric questions to a Pandas calculation tool and narrative questions to a metadata-filtered Hybrid RAG engine (BM25 + Vector). Achieved 100% Faithfulness and 94% Relevancy on a 25-query evaluation benchmark.",
+      "html_url": "https://github.com/SiddSynth/agentic-rag-financial-analyst",
+      "updated_at": "2026-12-08T12:02:27Z"
+    },
     {
       "name": "Podcast-OS",
       "stars": 0,
@@ -109,17 +120,6 @@
       "description": "",
       "html_url": "https://github.com/SiddSynth/EV-Charger-Operations-Platform",
       "updated_at": "2026-08-27T19:44:04Z"
-    },
-    {
-      "name": "agentic-rag-financial-analyst",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "fork": false,
-      "homepage": "",
-      "description": "An Agentic RAG assistant for analyzing SEC 10-K filings. Features an LLM query router directing numeric questions to a Pandas calculation tool and narrative questions to a metadata-filtered Hybrid RAG engine (BM25 + Vector). Achieved 100% Faithfulness and 94% Relevancy on a 25-query evaluation benchmark.",
-      "html_url": "https://github.com/SiddSynth/agentic-rag-financial-analyst",
-      "updated_at": "2026-07-06T16:41:05Z"
     },
     {
       "name": "RAG-Chatbot-Streamlit",
