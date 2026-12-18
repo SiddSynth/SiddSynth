@@ -1,16 +1,27 @@
 {
   "username": "SiddSynth",
   "name": "Siddharth Sharma",
-  "public_repos": 16,
-  "api_public_repos": 16,
+  "public_repos": 17,
+  "api_public_repos": 17,
   "total_stars": 0,
   "total_forks": 0,
   "followers": 0,
   "following": 0,
-  "snapshot_iso": "2026-12-17T22:38:43Z",
-  "snapshot_label": "DEC 17, 2026",
+  "snapshot_iso": "2026-12-18T22:35:54Z",
+  "snapshot_label": "DEC 18, 2026",
   "inclusion_rules": "All owned public repositories returned by /users/SiddSynth/repos?type=owner (paginated, 100/page).",
   "repos": [
+    {
+      "name": "sonic-canvas",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "fork": false,
+      "homepage": "https://sonic-canvas-xi.vercel.app/",
+      "description": "A retro browser synth that turns image brightness into a WAV and reconstructs its spectrogram.",
+      "html_url": "https://github.com/SiddSynth/sonic-canvas",
+      "updated_at": "2026-12-18T05:54:04Z"
+    },
     {
       "name": "mountain-goat-mountain-revived",
       "stars": 0,
