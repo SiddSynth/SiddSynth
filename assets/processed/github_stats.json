@@ -1,16 +1,27 @@
 {
   "username": "SiddSynth",
   "name": "Siddharth Sharma",
-  "public_repos": 17,
-  "api_public_repos": 17,
+  "public_repos": 18,
+  "api_public_repos": 18,
   "total_stars": 0,
   "total_forks": 0,
   "followers": 0,
   "following": 0,
-  "snapshot_iso": "2026-12-23T23:37:59Z",
-  "snapshot_label": "DEC 23, 2026",
+  "snapshot_iso": "2026-12-24T23:20:09Z",
+  "snapshot_label": "DEC 24, 2026",
   "inclusion_rules": "All owned public repositories returned by /users/SiddSynth/repos?type=owner (paginated, 100/page).",
   "repos": [
+    {
+      "name": "dataasset-radar",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "fork": false,
+      "homepage": "",
+      "description": "DataAsset Radar \u2014 Evidence-Led Enterprise Data Opportunity Finder (UK Logistics MVP). Independent portfolio prototype inspired by Vedron.ai.",
+      "html_url": "https://github.com/SiddSynth/dataasset-radar",
+      "updated_at": "2026-12-24T09:17:18Z"
+    },
     {
       "name": "sonic-canvas",
       "stars": 0,
